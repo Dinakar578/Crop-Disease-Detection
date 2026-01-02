@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Disease Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Crop Disease Detection</h1>
+    <p>Upload a crop leaf image to check if it is <b>Healthy</b> or <b>Diseased</b></p>
+
+    <form id="uploadForm">
+      <input type="file" id="leafImage" accept="image/*" required>
+      <button type="submit">Upload & Detect</button>
+    </form>
+
+    <canvas id="canvas" style="display:none;"></canvas>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
